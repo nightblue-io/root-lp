@@ -1,6 +1,6 @@
 +++
 title = "Open-Sourcing Jennah"
-date = "2026-12-24"
+date = "2026-12-24T05:15:00+09:00"
 tags = ["jennah", "open-source"]
 +++
 

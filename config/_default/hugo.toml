@@ -1,6 +1,7 @@
 baseurl = "" # Include trailing slash (somehow, doesn't work in Netlify if non-empty)
 title = "NightBlue"
 author = "Weru"
+timeZone = "Asia/Tokyo"
 canonifyurls = true
 [pagination]
 disableAliases = false
